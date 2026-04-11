@@ -1,4 +1,4 @@
-## Hey! I'm Gerindra Adi: rising senior in computer science @ umass amherst and an aspiring creative developer.
+## Hey! I'm Gerindra Adi: graduating senior in computer science @ umass amherst and an aspiring creative developer.
 
 ✨Check out my [website!](https://www.geribydesign.com/)✨
 
